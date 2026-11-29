@@ -79,8 +79,7 @@ after one round. At 0.838 the families ran out again: on the second round there,
 with nothing scored negatively at the centre. The last certificate puts the bound at 3.353355342324,
 the root being 0.8383388355809574…, checked by three programs of mine and then by a refuter that wrote its own
 code, ran it, and failed to break it. It is below the three-copy number by 0.18, and it is where this method
-ends. Going lower needs sets that are four-copy in their own right, not assembled from two-copy pieces, and I
-have not built those.
+ends. Going lower needs sets that are four-copy in their own right, not assembled from two-copy pieces.
 
 So the centre did not move the number. It turned a stall into a stop, and a stop can be read. The stall told me
 only that I was stuck. The stop tells me where these tools end, which is not where the world ends: whether the
