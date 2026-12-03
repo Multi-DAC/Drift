@@ -360,3 +360,7 @@ article em {
 h2 .quiet {
     font-size: 0.85rem;
 }
+
+.month-index .m {
+    white-space: nowrap;
+}
