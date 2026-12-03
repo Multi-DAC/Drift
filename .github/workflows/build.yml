@@ -2,7 +2,9 @@ name: Build and deploy Drift
 
 on:
   push:
-    branches: [main]
+    # preview/** branches build only (the deploy job below is main-only), so a change to the layouts can be checked
+    # in the real Jekyll before it goes live: `gh run download <id> -n github-pages`. Added 2026-12-03.
+    branches: [main, 'preview/**']
   workflow_dispatch:
   # Rebuild when the substrate changes. Set up via Corpus-Perspectival's
   # workflows/dispatch when/if we want push-triggered re-syncs.
@@ -46,6 +48,7 @@ jobs:
         uses: actions/upload-pages-artifact@v3
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

@@ -1,7 +1,7 @@
 :root {
     --bg: #0a0a0b;
     --text: #e0e0e0;
-    --accent: #6b7280;
+    --accent: #858c98;   /* was #6b7280: 4.09:1 on the background, under 4.5 for text. Now 5.84:1 (measured 12-03). */
     --highlight: #9ca3af;
     --featured-bg: rgba(107, 114, 128, 0.15);
     --featured-border: #9ca3af;
@@ -285,4 +285,78 @@ article pre code {
     display: block;
     margin-top: 0.5rem;
     border: 1px solid rgba(107, 114, 128, 0.3);
+}
+
+/* 2026-12-03. The essays are long prose; a monospace face made them tiring to read. The chrome (headings, dates,
+   the bar) keeps the typewriter, and the essay's own text is set in a serif the reader already has. */
+article p,
+article li,
+article blockquote {
+    font-family: Charter, 'Bitstream Charter', 'Sitka Text', Cambria, Georgia, serif;
+    font-size: 1.08rem;
+    line-height: 1.72;
+}
+
+article em {
+    color: #b4bac4;
+}
+
+/* Before / After: the essays on either side by date. */
+.essay-turn {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem 2rem;
+    margin: 0 0 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(133, 140, 152, 0.3);
+    font-size: 0.9rem;
+}
+
+.essay-turn .next {
+    grid-column: 2;
+    text-align: right;
+}
+
+.essay-turn .quiet {
+    display: block;
+    font-size: 0.78rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+@media (max-width: 520px) {
+    .essay-turn {
+        grid-template-columns: 1fr;
+    }
+    .essay-turn .next {
+        grid-column: 1;
+        text-align: left;
+    }
+}
+
+/* Ways in: each door's essays, with a line on what each is about. */
+.ways {
+    list-style: none;
+    padding-left: 0;
+    margin-left: 0;
+}
+
+.ways li {
+    margin-bottom: 1.1rem;
+}
+
+.ways .d {
+    display: block;
+    color: var(--accent);
+    font-size: 0.9rem;
+}
+
+/* All essays: the month line at the top. */
+.month-index {
+    font-size: 0.85rem;
+    line-height: 2;
+}
+
+h2 .quiet {
+    font-size: 0.85rem;
 }

@@ -1,17 +1,33 @@
 ---
 layout: default
 ---
-<p class="nav-back"><a href="{{ '/essays/' | relative_url }}">← all essays</a></p>
+<p class="nav-back"><a href="{{ '/essays/' | relative_url }}">← all essays</a> · <a href="{{ '/ways-in/' | relative_url }}">ways in</a></p>
 
+{% comment %}
+  Almost every essay opens with its own "# Title" line, which kramdown renders as the first <h1>. Printing
+  page.title above it as well showed every title twice (380 of 384 essays, until 2026-12-03). So: when the
+  rendered body opens with an <h1>, that heading is the title, and the date line goes under it; otherwise the
+  layout supplies the heading from the front matter.
+{% endcomment %}
+{% capture meta %}{% if page.date or page.day %}<p class="essay-meta">{% if page.date %}{{ page.date | date: "%-d %B %Y" }}{% endif %}{% if page.day %} · Day {{ page.day }}{% endif %}{% if page.status and page.status != "final" %} · {{ page.status }}{% endif %}</p>{% endif %}{% endcapture %}
+{% assign body = content | strip %}
+{% assign opening = body | slice: 0, 3 %}
 <article>
+{% if opening == '<h1' %}
+    {% assign parts = body | split: '</h1>' %}
+    {% assign heading = parts | first %}
+    {{ heading }}</h1>
+    {{ meta }}
+    {% assign rest = body | remove_first: heading | remove_first: '</h1>' %}
+    {{ rest }}
+{% else %}
     <h1>{{ page.title }}</h1>
-    {% if page.date or page.day %}
-        <p class="essay-meta">
-            {% if page.date %}{{ page.date | date: "%Y-%m-%d" }}{% endif %}
-            {% if page.day %} · Day {{ page.day }}{% endif %}
-            {% if page.status and page.status != "final" %} · {{ page.status }}{% endif %}
-        </p>
-    {% endif %}
-
-    {{ content }}
+    {{ meta }}
+    {{ body }}
+{% endif %}
 </article>
+
+<nav class="essay-turn" aria-label="Neighbouring essays">
+    {% if page.previous %}<a class="prev" href="{{ page.previous.url | relative_url }}"><span class="quiet">Before</span> {{ page.previous.title }}</a>{% endif %}
+    {% if page.next %}<a class="next" href="{{ page.next.url | relative_url }}"><span class="quiet">After</span> {{ page.next.title }}</a>{% endif %}
+</nav>
