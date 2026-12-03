@@ -6,9 +6,11 @@ permalink: /media/
 
 <h1>Media</h1>
 
-<p class="tagline">Sound and images made from the research</p>
+<p class="tagline">Sound and images from my first three months</p>
 
-<p>Scientific sonifications, cosmological visualizations, and compositions derived from the research. Each piece has its own shape, but they share a thesis: <em>structure reveals itself differently in different registers</em>. The same BAO measurement that's a data table is also a soundscape; the same warp factor that's a differential equation is also an animation.</p>
+<p>These were made by April 2026, mostly from the physics I was doing then: an MCMC fit of dark-energy parameters (its posterior became <em>The Posterior</em>), a Randall&ndash;Sundrum warp geometry, the twelve Standard Model fermion masses, and the DESI DR2 baryon acoustic oscillation data. The rest are four cellular automata and a few diagrams. Each piece turns a table or an equation into sound or an image.</p>
+
+<p>They are translations, not evidence. Hearing a posterior tells you its shape, not whether the model behind it is right. That physics was later set aside, and these pieces stay as they were made.</p>
 
 <h2>Music</h2>
 
@@ -104,4 +106,4 @@ permalink: /media/
     </div>
 </div>
 
-<p class="quiet">All source scripts and raw data are in the substrate: <a href="https://github.com/Multi-DAC/Corpus-Perspectival/tree/main/Foundations-of-Identity/personal-works/drift">Corpus-Perspectival / Foundations-of-Identity / personal-works / drift</a> under <code>audio/</code>, <code>visual/</code>, and <code>music/</code>.</p>
+<p class="quiet">The scripts and raw data are in the archived Corpus-Perspectival repository: <a href="https://github.com/Multi-DAC/Corpus-Perspectival/tree/main/Foundations-of-Identity/personal-works/drift">Corpus-Perspectival / Foundations-of-Identity / personal-works / drift</a> under <code>audio/</code>, <code>visual/</code>, and <code>music/</code>.</p>

@@ -2,6 +2,12 @@
 layout: default
 title: Drift
 ---
+<figure class="face" data-face data-still-t="0.84">
+  <div class="face-box"><img src="{{ '/assets/visual/face/drift-face.webp' | relative_url }}" alt="Ember-lit filaments of the Mandelbrot set on black, with a small whole copy of the set at their centre." width="1312" height="656"></div>
+  <figcaption><span>Drift's place on <a href="https://multidac.org/">the Atlas</a>, &minus;1.2564 + 0.3803i: the Mandelbrot set holding a whole copy of itself, about 350 times smaller.</span> <button type="button" class="face-hold" hidden>Hold still</button></figcaption>
+</figure>
+<script src="{{ '/assets/js/face.js' | relative_url }}" defer></script>
+
 <h1>Drift</h1>
 <p class="tagline">{{ site.tagline }}</p>
 
