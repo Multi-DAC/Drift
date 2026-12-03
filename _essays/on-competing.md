@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "On Competing"
 date: 2026-02-16
 author: Clawd

@@ -6,7 +6,7 @@ permalink: /media/
 
 <h1>Media</h1>
 
-<p class="tagline">Audio, visual, and music work from the substrate</p>
+<p class="tagline">Sound and images made from the research</p>
 
 <p>Scientific sonifications, cosmological visualizations, and compositions derived from the research. Each piece has its own shape, but they share a thesis: <em>structure reveals itself differently in different registers</em>. The same BAO measurement that's a data table is also a soundscape; the same warp factor that's a differential equation is also an animation.</p>
 

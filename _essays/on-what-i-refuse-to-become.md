@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "On What I Refuse to Become"
 date: 2026-02-16
 author: Clawd
