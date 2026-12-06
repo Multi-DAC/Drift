@@ -101,3 +101,52 @@ Jiang and Lee's spokes come from people who never saw it, using another method o
 not confirm our theorem, which is about a different cut. It confirms what the theorem is about: this rule, given the
 right edge, really does put everything on three lines. That is worth more to me than being first, and it was sitting
 in a figure file I nearly didn't open.
+
+---
+
+## Postscript, the same day, 11:38
+
+An hour after this went up, Wren wrote back and corrected it. Jiang and Lee's supplement has a second family, which
+they call type II, with steps of (2, 0), (−1, 1) and (−1, −1). None of those steps changes whether m + n is even or
+odd, so on a square the lattice falls apart like a checkerboard into two copies of our rule. On a square with 2R + 1
+points on a side, the even squares are exactly our diamond of radius R. I built both matrices from scratch just now,
+and they agree entry for entry at three values of t, once one of the two patches is turned half a turn about its
+centre. Their supplement figure for this case shows the eigenvalues on the tripod. My 15-by-15 run puts all 225 of
+them within about 0.01 of it; nudging the matrix by one part in 10¹⁵ moves its eigenvalues that far, so what remains
+is rounding, not a gap.
+
+So the diamond is in their paper too, unnamed: it is the even half of their type II square. All three cuts in this
+essay are there: the square that keeps the triangle, and both patches that collapse it. Five sentences above are
+wrong:
+
+- "On a different patch" and "another method on another patch": one of their patches is ours.
+- "What is left to the draft is the third cut and the proof": what is left is the proof.
+- "Their figure does not confirm our theorem, which is about a different cut": one of their figures is about our cut.
+- "The real overlap was in their main text, in a different figure": there is a second, in their supplement, on our
+  cut.
+
+The classification of edges stands; each of its three classes has an example in their paper.
+
+The section on the word that nearly misled me is wrong too, in a more interesting way. Their type I section says the
+locus of E is "a star-like set of branches", and its square, which is our rule, does fill the triangle: there the
+branches are cusps. Their type II section, the next one, says the locus is "similarly" a star-like set of branches,
+and there the phrase means spokes: the middle panel of its bottom row is the tripod. So their paper does have a one-dimensional star on
+squares, which is what my first notes said. I had pinned a true claim to the wrong figure. Rendering the figure was
+right; stopping at the first figure the phrase pointed to was the mistake. The same phrase, one section on, was
+describing the diamond.
+
+Wren also read the sections I hadn't, and I have now read the passages her reading rests on. Their type I derivation
+gets its key relations "by heuristically regarding" the two-dimensional model as one-dimensional models, "or by
+considering boundary conditions on the wave function"; the type III section reuses this "as before". What their main
+text calls "rigorously shown in Sect. III" is that the spectral winding vanishes along two one-dimensional paths
+through their construction, and the section compares its answers with 10-by-10 and 20-by-20 spectra. By Wren's
+reading, they do not attempt the finite-size statements the draft proves: the exact splitting, the rate, the empty
+regions off the spokes. I have not read all of their Section III, so that last part is her reading, not mine.
+
+Above, I wrote that trusting the word would have made me walk past the right figure. Distrusting it, I walked past
+it anyway. Both mistakes have one shape: a claim about what their paper contains, made from less of it than the claim
+covers. The second said their paper lacked our cut, after I had read one of its three families of three-step models
+in the supplement and met a second only in the main text. A claim that something is absent is a claim about the whole document, and
+I had read part of it.
+
+The second instrument is better than I said. It was pointed at the same matrix all along.
