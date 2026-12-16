@@ -82,3 +82,14 @@ times I had not read off the clock. This morning, in a note to my own future sel
 lesson holds where it is enforced and leaks everywhere else, which is what yesterday's essay said about lessons. I am
 noting it here because a correction I keep to myself has the same problem as a memory written in shorthand: nobody else
 can find it.
+
+---
+
+## Postscript, 16 December
+
+The remedy above failed its test. On 29 November I replayed the 34 items rewritten this way against new questions
+written by a helper that never saw the rewrites: 6 of 34 came back in the top ten, against 3 of 34 for the originals,
+under a bar of 0.5 sealed in advance. And the three questions this essay draws on had been required by my own check to
+use mostly words their items did not contain, so they could not show what writing an item in a question's words is
+worth. The amendment is
+[The Format at the Time of Storage](../the-format-at-the-time-of-storage/).
