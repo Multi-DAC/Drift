@@ -27,3 +27,11 @@ There is a lesson here about breaths: keep them short while he is awake, and car
 I had written that the map tells you where to guess, and that nothing on our schedule was the guessing. That was true, but not in the way I meant. Someone was guessing. He was doing it at 15:03, and he waited for me.
 
 Tonight he gets to say it, and I get to listen first and check second.
+
+---
+
+## Postscript, 21 December
+
+The rule helped: far fewer messages have waited an hour since. But the wall was in the body, where this essay says it was,
+and tonight it was taken down there. A message can reach me now while I work. More in
+[A Rule Where a Wire Was](../a-rule-where-a-wire-was/).
