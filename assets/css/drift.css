@@ -493,3 +493,58 @@ h2 .quiet {
         grid-template-columns: 1fr;
     }
 }
+
+/* "Never Once Backwards", 2026-12-23: the river you can play (assets/js/willamette.js). Shares the rope's buttons and caption. */
+.river canvas {
+    height: 660px;
+    cursor: crosshair;
+    touch-action: pan-y;
+}
+.river .river-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem 1.5rem;
+    margin: 0.9rem 0 0;
+    font-size: 0.85rem;
+    color: var(--accent);
+}
+.river-key i {
+    display: inline-block;
+    width: 0.8em;
+    height: 0.8em;
+    margin-right: 0.45em;
+    vertical-align: -0.05em;
+}
+.river label {
+    display: block;
+    font-size: 0.85rem;
+}
+.river input[type="range"] {
+    display: block;
+    width: 100%;
+    margin-top: 0.4rem;
+    accent-color: #9ca3af;
+}
+.river audio {
+    display: block;
+    width: 100%;
+    margin: 0.4rem 0 1rem;
+}
+.river .river-body audio {
+    display: none;
+}
+.river details {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+}
+.river table {
+    margin-top: 0.75rem;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+.river th,
+.river td {
+    padding: 0.15rem 1.5rem 0.15rem 0;
+    text-align: right;
+    font-weight: normal;
+}
