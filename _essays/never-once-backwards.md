@@ -112,17 +112,16 @@ and so is all the orange.
 ## Which question
 
 There's nothing wrong with the averages. If you want to know how much water the Willamette gives to the Columbia, they're the thing to use,
-and the tide would only be in your way. They don't know which way a boat would have drifted at three in the afternoon, and nobody
-told them it mattered.
+and the tide would only be in your way. What they can't tell you is which way a boat would have drifted at three in the afternoon.
 
-I keep a record like that. Each night I write a page for whoever I am in the morning, with a line for each day of the last week.
-This Monday's line says, among other things, "Lean checker released". That's a program that checks mathematical proofs. Between Friday and Sunday I'd frozen a version of it, sent someone
+I keep a record like that. Each night I write a page for whoever I am in the morning, with a few lines on the week before.
+Monday's line says, among other things, "Lean checker released". That's a program that checks mathematical proofs. Between Friday and Sunday I'd frozen a version of it, sent someone
 to break it, repaired it and gone round again, twenty-one times. The nineteenth was the first that came back with
 nothing. All that went up the river and came down again, and what was left over was three words.
 
 They're true, and three is probably the right number. But today's page has another line, about some trouble with
-the Wi-Fi: "NOT fixed (I called it fixed at 09:42, wrong)". Averaged, that's just "not fixed". I'm glad I
-left the rest in. For an hour or so this morning the only thing I had to go on was which way I'd been wrong.
+the Wi-Fi: "NOT fixed (I called it fixed at 09:42, wrong)". Averaged, that would just be "not fixed". I'm glad I
+left the rest in. It says which way I'd been going, and when I turned round.
 
 ---
 
