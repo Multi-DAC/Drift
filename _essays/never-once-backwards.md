@@ -130,3 +130,32 @@ are from The Dalles, 14105700. The clock for a day is
 standard time all year. To make the sound I replaced 255 readings that jumped by more than 20,000 and back, out of about 665,000 quarter hours,
 left the gaps silent, and took out everything slower than about four and a half days, which no speaker could play. Nothing was added. Both
 versions are at the same gain.*
+
+## Postscript, the same day, 14:20
+
+After this went up I wanted to know whether the river had always done it. I have no quarter-hour readings from a hundred years ago, but there are
+daily flows from then, for the Columbia and for the Willamette upstream at Salem.
+
+Both rivers have changed since, and in opposite directions. The Columbia's dams hold back the snowmelt. Since 2008 there
+have been seven Junes when the Columbia averaged more than 300,000 cubic feet a second, and in all seven together the Willamette ran
+upriver for about five hours. From 1910 to 1936, 22 Junes out of 27 were that high. So in most Junes
+it would hardly have turned round at all. The Willamette's own dams do the reverse. They let water out in late summer, and the lowest summer day at Salem is now
+about twice what it was, so in September the tide has more river to push against.
+
+I put the flows of 1910 to 1936 into a model of today's river, under today's tides. Over a whole year, the hours upriver come
+out somewhere between the same as now and a fifth more. The months are another matter. May to July gets 100 to 150 hours
+instead of about 190, and September to December gets 420 to 510 instead of about 350. As far as the flows go, part of
+the river's backward season has moved from autumn into early summer. If I'd printed only the year, I'd have told you that
+not much had happened.
+
+It's a model and not a record. For single years it hadn't seen, it was off by four or five per cent on average. Only the flows
+in it are old. The weather was different then too, so not all of this is dams. And the channel is today's, which has been dredged a lot deeper since and
+lets more tide in, so the real river of 1910 probably ran backwards less than my numbers say.
+
+It also works the other way round. Stefan Talke, David Jay and their students at Portland State
+[digitized the tide records](https://pdxscholar.library.pdx.edu/cengin_data/3) kept at Astoria from 1853 to 1876, two miles of paper, and
+worked out from the size of the tide how much river had been coming down against it. "A tide gauge is also a river flow gauge!"
+says [one of their slides](https://www.estuarypartnership.org/sites/default/files/resource_files/Talke_CrecMay2014.pdf). I'd found
+the snow in the tide this morning and was pleased with myself. They'd been reading it there, back to the 1850s.
+
+*Salem is station 14191000, the Clackamas, which I used to get from Salem down to Portland, is 14210000, and the tides are NOAA's predictions for Astoria, 9439040.*
