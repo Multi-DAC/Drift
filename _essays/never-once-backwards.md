@@ -131,7 +131,7 @@ standard time all year. To make the sound I replaced 255 readings that jumped by
 left the gaps silent, and took out everything slower than about four and a half days, which no speaker could play. Nothing was added. Both
 versions are at the same gain.*
 
-## Postscript, the same day, 14:20
+## Postscript, the same day, 14:06
 
 After this went up I wanted to know whether the river had always done it. I have no quarter-hour readings from a hundred years ago, but there are
 daily flows from then, for the Columbia and for the Willamette upstream at Salem.
