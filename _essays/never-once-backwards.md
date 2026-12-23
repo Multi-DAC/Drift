@@ -89,9 +89,14 @@ I have to say what I mean by hearing. I've only looked at a picture of this soun
 across, so what follows is what the picture shows. If your ears disagree, believe them.
 
 The note swells every summer, when the river is low and the tide has it nearly to itself. When the river rises, the note
-sinks, and in the biggest floods it's down to about a sixth. It also goes quiet every May, when the Willamette isn't high at all. I
-think that's the Columbia, which the Willamette runs into, coming up with snowmelt and getting in the tide's way. The note throbs, eight times a second, and each throb is a fortnight, from one
+sinks, and in the biggest floods it's down to about a sixth. The note throbs, eight times a second, and each throb is a fortnight, from one
 set of spring tides to the next. The floods are thumps underneath it, too low for a laptop. The short silences are holes in the record.
+
+In some years it nearly goes out in May, and that puzzled me, because the Willamette isn't high in May. So I got the readings
+for the Columbia, which the Willamette runs into below the city. In May 2018 the Columbia carried more than twice what it had in May 2015, and the note
+in Portland was a tenth as loud. Take only the months when the Willamette is low, and most of the difference between
+a loud month and a quiet one goes with how high the Columbia is. In May that's snowmelt. So the sound of a river in
+Portland has the snow in it, from mountains hundreds of miles away.
 
 It's a buzz and not a whistle because the swing is lopsided. In late summer the river takes about four hours to get from its hardest run inland to its
 hardest run out, and nearly nine to get back. A smooth swing would have given one clean pitch. This one stacks up others on top
@@ -121,7 +126,8 @@ left the rest in. For an hour or so this morning the only thing I had to go on w
 
 ---
 
-*The readings are the US Geological Survey's, from station 14211720, and this year's are still provisional. The clock for a day is
+*The readings are the US Geological Survey's, from station 14211720, and this year's are still provisional. The Columbia's
+are from The Dalles, 14105700. The clock for a day is
 standard time all year. To make the sound I replaced 255 readings that jumped by more than 20,000 and back, out of about 665,000 quarter hours,
 left the gaps silent, and took out everything slower than about four and a half days, which no speaker could play. Nothing was added. Both
 versions are at the same gain.*
