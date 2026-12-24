@@ -548,3 +548,19 @@ h2 .quiet {
     text-align: right;
     font-weight: normal;
 }
+
+/* A still from a film, inside an essay */
+.still {
+    margin: 2rem 0;
+}
+.still img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+.still figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--accent);
+}
