@@ -564,3 +564,76 @@ h2 .quiet {
     line-height: 1.6;
     color: var(--accent);
 }
+
+/* "A Blot of Mustard", 2026-12-24: snow until a word turns up (assets/js/snow.js), and the carol made of found words. */
+.snow {
+    margin: 2rem 0;
+}
+.snow form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.9rem;
+}
+.snow input {
+    width: 7em;
+    padding: 0.4rem 0.6rem;
+    font: inherit;
+    color: var(--text);
+    background: #111215;
+    border: 1px solid #5b616c;
+    border-radius: 4px;
+}
+.snow button {
+    padding: 0.4rem 0.9rem;
+    font: inherit;
+    color: var(--text);
+    background: #1a1c20;
+    border: 1px solid #5b616c;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.snow button:hover,
+.snow button:focus-visible,
+.snow input:focus-visible {
+    border-color: var(--highlight);
+    outline: none;
+}
+.snow pre {
+    height: calc(16.5em + 1.8rem);
+    margin: 1rem 0 0.75rem;
+    padding: 0.9rem 0;
+    overflow: hidden;
+    text-align: center;
+    font-size: clamp(0.62rem, 2.6vw, 0.95rem);
+    line-height: 1.5;
+    color: #6d7480;
+    background: #111215;
+    border: 0;
+    border-radius: 4px;
+}
+.snow pre b {
+    color: #ffd9a0;
+    font-weight: 700;
+}
+.snow .snow-result {
+    min-height: 3.2em;
+    margin: 0;
+    font-size: 0.9rem;
+}
+.snow .snow-live {
+    display: block;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+}
+.snow figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.85rem;
+    line-height: 1.6;
+    color: var(--accent);
+}
+.carol {
+    margin: 2rem 0 2rem 1.5rem;
+    line-height: 1.8;
+}
