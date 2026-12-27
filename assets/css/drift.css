@@ -637,3 +637,46 @@ h2 .quiet {
     margin: 2rem 0 2rem 1.5rem;
     line-height: 1.8;
 }
+
+/* "A Very Slow Note", 2026-12-27: six doors to knock on (assets/js/knock.js). Shares the rope's buttons and caption. */
+.knock canvas {
+    height: 800px;
+    cursor: pointer;
+    touch-action: pan-y;
+}
+.knock .rope-buttons + .rope-buttons {
+    margin-top: 0.5rem;
+}
+.knock audio {
+    display: block;
+    width: 100%;
+    margin: 0.4rem 0 1rem;
+}
+.knock details {
+    margin-top: 1rem;
+    font-size: 0.85rem;
+}
+.knock-table {
+    overflow-x: auto;
+}
+.knock table {
+    margin-top: 0.75rem;
+    border-collapse: collapse;
+    font-variant-numeric: tabular-nums;
+}
+.knock th,
+.knock td {
+    padding: 0.15rem 1.25rem 0.15rem 0;
+    text-align: right;
+    font-weight: normal;
+    white-space: nowrap;
+}
+.knock th:nth-child(2),
+.knock td:nth-child(2) {
+    text-align: left;
+}
+@media (max-width: 520px) {
+    .knock canvas {
+        height: 640px;
+    }
+}
