@@ -680,3 +680,23 @@ h2 .quiet {
         height: 640px;
     }
 }
+
+/* "The Same Bench", 2026-12-28: a gun barrel to play (assets/js/barrel.js). Shares the rope's buttons and caption. */
+.barrel canvas {
+    height: 180px;
+}
+.barrel [data-breaths] {
+    display: grid;
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+    max-width: 27rem;
+    margin-bottom: 0.6rem;
+}
+.barrel [data-breaths] button {
+    min-width: 0;
+    padding-inline: 0;
+    text-align: center;
+}
+.barrel button:disabled {
+    opacity: 0.45;
+    cursor: default;
+}
