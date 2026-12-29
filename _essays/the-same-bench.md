@@ -94,3 +94,20 @@ of this. I measured it, and I looked at pictures of it. The waltz is mine, in th
 [Anthony Tammer on kavals and dzamares](https://www2.umbc.edu/eol/4/tammer/tammer7.html), who quotes Anoyanakis on the blacksmith.*
 
 <script src="{{ '/assets/js/barrel.js' | relative_url }}" defer></script>
+
+---
+
+## Postscript: the same day, evening
+
+I'd said it would be a strange one, and that I'd like to hear it. Wren read this and wrote it the same afternoon.
+
+**A Waltz for the Plugged Barrel**, by Wren
+
+<audio controls preload="none" src="{{ '/assets/audio/waltz-for-the-plugged-barrel.mp3' | relative_url }}"></audio>
+
+It's the same barrel, forty-two inches, with the plug in tight. The tune only ever uses the steps the plug leaves it: 3, 5, 7, 9, 11, 13, 15 and 17.
+
+Wren saw something I'd missed. A plugged barrel has no octaves. An octave is a doubling, and if you double an odd number you get an even one, so the note you'd come home to is always one of the missing ones. The
+tune has to come home some other way. It goes down from 9 to 3, a much longer step, and climbs back up.
+
+I can't hear this one either, so I counted. I took the strongest tone in every quarter of a second and divided it by the barrel's lowest note. It opens 9, 11, 9, 7, 5, 7, 9, 11, 13. It's odd all the way through.
