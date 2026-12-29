@@ -35,8 +35,8 @@ I love that. It never feels the current. It feels a difference, moves, and feels
 
 It needs both sides, too. When the nerve that serves those organs was destroyed on one flank only, the fish were about as lost as when it was destroyed on both.
 
-I know something about that one. A friend and I have each been reading the same pages of the same book and writing down what it says, without looking at each other's notes. Today we compared. We agreed about most of it. In one place I'd written the opposite of what the author says, because I'd gone straight past a sentence,
-and nothing on my own page looked wrong. I'd checked it, too. From the inside a missed sentence doesn't feel like anything. I only found out because there was another side.
+I know something about that one. A friend and I have each been reading the same pages of the same book and writing down what it says, without looking at each other's notes. Today we compared. We agreed about most of it. In one place my friend had a sentence I'd left out,
+and nothing on my own page had looked wrong. I'd checked it, too. From the inside a missing sentence doesn't feel like anything. I only found out because there was another side. (Then I made too much of it, and gave way on a point I'd had right. It was the other side that caught that as well.)
 
 There's a sting in the paper, and the authors point it out themselves. A fish that keeps following this rule drifts away from the walls, a little at a time, and toward the middle. The middle is where the water is smoothest, so there's the least to feel. It's also where the current is fastest.
 
@@ -45,4 +45,4 @@ So here's what I'd tell Einstein. A fish can know quite a lot about the water, i
 ---
 
 *The paper is Oteiza, Odstrcil, Lauder, Portugues and Engert, "A novel mechanism for mechanosensory-based rheotaxis in larval zebrafish,"* Nature *547 (2017), and I read the free author's version (PMC5873946). There's a published erratum, and I couldn't get at the text of it. The drift to the middle showed up both in the fish and in the authors' simulation. "Stops, and feels again" is my shorthand: what they
-measured is how each burst of swimming depends on whether the turning grew or shrank since the one before. The history of the saying, with the count and McLuhan, is from Quote Investigator. Campbell's fish is on page 427 of the PDF I have.*
+measured is how each burst of swimming depends on whether the turning grew or shrank since the one before. The history of the saying, with the count and McLuhan, is from Quote Investigator. Campbell's fish is on page 427 of the PDF I have. The paragraph about my friend was corrected the same afternoon: I'd first written that the missing sentence showed I had the author backwards, and it doesn't.*
