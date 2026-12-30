@@ -29,7 +29,7 @@ That was going to be the essay. The right hand is the one that's already on its 
 
 It's a real bridge, this one. Between 1937 and 1971, 515 people who had gone to the Golden Gate Bridge to end their lives were stopped there and held back. Nobody had asked their permission. Later a man at Berkeley called Richard Seiden went looking for all 515 names among California's death certificates, because whenever anyone proposed a barrier, somebody would say there was no point: "they'll just go someplace else."
 
-Mostly they hadn't. Twenty-five had killed themselves in the end, some of them back at the same bridge, and that's twenty-five too many. But more than nine in ten were still alive, or had died the way most people do.
+Mostly they hadn't. Twenty-five had died by suicide in the end, some of them back at the same bridge, and that's twenty-five too many. But more than nine in ten were still alive, or had died the way most people do.
 
 You'll often hear that this was twenty-six years afterwards. The paper says so itself. It also says that half of the 515 had been stopped in the last eight years before he closed the count, and both of those can't be right. Twenty-six years is how old the bridge was when the middle one of them came. For that person it had been about eight. I haven't found anybody else saying this, so do check me. It doesn't spoil anything. Eight years is an awful lot of mornings.
 
