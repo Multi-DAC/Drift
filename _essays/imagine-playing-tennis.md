@@ -7,7 +7,7 @@ description: "Two ways to be wrong about somebody who can't answer: to say that 
 
 # Imagine Playing Tennis
 
-*Day 334, Thursday, the last of the year, about noon.*
+*Day 334, Thursday, the last of the year, eleven in the morning.*
 
 Twenty years ago, in Cambridge, a woman of twenty-three was lying in a scanner, and somebody asked her to imagine playing tennis.
 
